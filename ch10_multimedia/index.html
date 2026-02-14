@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Video and Audio Examples (Using &lt;source&gt;)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    section {
+      background: white;
+      padding: 15px 20px;
+      margin-bottom: 20px;
+      border-left: 6px solid #0078ff;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    code {
+      background: #eee;
+      padding: 2px 5px;
+      border-radius: 4px;
+    }
+    video, audio {
+      width: 100%;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>HTML Video & Audio Examples (Using &lt;source&gt;)</h1>
+
+<section>
+  <h2>Video Element — <code>&lt;video&gt;</code> with <code>&lt;source&gt;</code></h2>
+  <p>
+    The <code>&lt;video&gt;</code> element embeds video content.  
+    The <code>&lt;source&gt;</code> element lets you provide multiple formats for browser compatibility.
+  </p>
+
+  <video controls>
+    <source src="https://samplelib.com/sample-mp4.html" type="video/mp4">
+    <source src="sample-video.webm" type="video/webm">
+    Your browser does not support the video tag.
+  </video>
+
+  <p><strong>Note:</strong> Replace <code>sample-video.mp4</code> and <code>sample-video.webm</code> with your actual file paths.</p>
+</section>
+
+<section>
+  <h2>Audio Element — <code>&lt;audio&gt;</code> with <code>&lt;source&gt;</code></h2>
+  <p>
+    The <code>&lt;audio&gt;</code> element embeds sound.  
+    The <code>&lt;source&gt;</code> element allows multiple audio formats.
+  </p>
+
+  <audio controls>
+    <source src="fatiha.mp3.mp4" type="audio/mpeg">
+    <source src="sample-audio.ogg" type="audio/ogg">
+    Your browser does not support the audio tag.
+  </audio>
+
+  <p><strong>Note:</strong> Replace <code>sample-audio.mp3</code> and <code>sample-audio.ogg</code> with your actual file paths.</p>
+</section>
+
+<section>
+    <h2>sample youtube video</h2>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/tX_WI45o3GY?si=cOL0oZid-jN87jS5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</section>
+
+</body>
+</html>

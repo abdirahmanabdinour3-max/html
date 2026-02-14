@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Soldier Registration Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            background: linear-gradient(135deg, #1f4037, #99f2c8);
+            padding: 30px;
+        }
+
+        .form-container {
+            max-width: 900px;
+            margin: auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #1f4037;
+        }
+
+        fieldset {
+            border: 2px solid #1f4037;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+        }
+
+        legend {
+            padding: 0 10px;
+            font-weight: bold;
+            color: #1f4037;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 15px;
+        }
+
+        label {
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        input,
+        select,
+        textarea {
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #1f4037;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .inline-group {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .inline-group label {
+            font-weight: normal;
+        }
+
+        .range-output {
+            font-weight: bold;
+            color: #1f4037;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .submit-btn {
+            background: #1f4037;
+            color: white;
+        }
+
+        .reset-btn {
+            background: #ccc;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+
+        @media (max-width: 600px) {
+            .inline-group {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h1>Soldier Registration Form</h1>
+
+    <form>
+
+        <!-- Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <div class="form-group">
+                <label>Full Name *</label>
+                <input type="text" placeholder="Enter full name" required>
+            </div>
+
+            <div class="form-group">
+                <label>National ID Number *</label>
+                <input type="number" required>
+            </div>
+
+            <div class="inline-group">
+                <div class="form-group">
+                    <label>Date of Birth *</label>
+                    <input type="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Gender *</label>
+                    <select required>
+                        <option value="">Select</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Blood Group</label>
+                <select>
+                    <option>A+</option>
+                    <option>A-</option>
+                    <option>B+</option>
+                    <option>B-</option>
+                    <option>AB+</option>
+                    <option>AB-</option>
+                    <option>O+</option>
+                    <option>O-</option>
+                </select>
+            </div>
+        </fieldset>
+
+        <!-- Contact Details -->
+        <fieldset>
+            <legend>Contact Details</legend>
+
+            <div class="form-group">
+                <label>Email *</label>
+                <input type="email" placeholder="email@example.com" required>
+            </div>
+
+            <div class="form-group">
+                <label>Phone Number *</label>
+                <input type="tel" required>
+            </div>
+
+            <div class="form-group">
+                <label>Home Address</label>
+                <textarea placeholder="Enter full address"></textarea>
+            </div>
+        </fieldset>
+
+        <!-- Military Details -->
+        <fieldset>
+            <legend>Military Details</legend>
+
+            <div class="inline-group">
+                <div class="form-group">
+                    <label>Rank *</label>
+                    <select required>
+                        <option>Private</option>
+                        <option>Corporal</option>
+                        <option>Sergeant</option>
+                        <option>Lieutenant</option>
+                        <option>Captain</option>
+                        <option>Major</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Unit *</label>
+                    <input type="text" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Skills</label>
+                <div class="inline-group">
+                    <label><input type="checkbox"> Combat</label>
+                    <label><input type="checkbox"> Medical</label>
+                    <label><input type="checkbox"> Engineering</label>
+                    <label><input type="checkbox"> Communication</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Fitness Level</label>
+                <input type="range" min="1" max="10">
+            </div>
+
+            <div class="form-group">
+                <label>Upload Photo</label>
+                <input type="file" accept="image/*">
+            </div>
+        </fieldset>
+
+        <!-- Account & Misc -->
+        <fieldset>
+            <legend>Account & Preferences</legend>
+
+            <div class="form-group">
+                <label>Password *</label>
+                <input type="password" required>
+            </div>
+
+            <div class="form-group">
+                <label>Preferred Uniform Color</label>
+                <input type="color">
+            </div>
+
+            <div class="form-group">
+                <label>Availability Time</label>
+                <input type="time">
+            </div>
+
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" required>
+                    I confirm that the above information is accurate
+                </label>
+            </div>
+        </fieldset>
+
+        <div class="buttons">
+            <button type="reset" class="reset-btn">Reset</button>
+            <button type="submit" class="submit-btn">Register Soldier</button>
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>

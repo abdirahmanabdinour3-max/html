@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Semantic HTML Showcase</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f2f5;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0077b6;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #7209b7;
+            color: white;
+            padding: 15px;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            gap: 20px;
+            padding: 20px;
+            background: #38b000;
+        }
+
+        section {
+            background: #52b788;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        article {
+            background: #ffd166;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        aside {
+            background: #ff8fab;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        figure {
+            background: #e0e0e0;
+            padding: 10px;
+            margin: 10px 0;
+            text-align: center;
+        }
+
+        figcaption {
+            font-style: italic;
+            font-size: 14px;
+        }
+
+        details {
+            margin-top: 10px;
+            background: #fff3cd;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #6c757d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        mark {
+            background: #ffea00;
+            padding: 3px;
+        }
+
+        address {
+            font-style: normal;
+            margin-top: 10px;
+        }
+
+        time {
+            font-weight: bold;
+            color: #003566;
+        }
+
+        @media (max-width: 768px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Semantic HTML5 Layout</h1>
+    <p>Visual demonstration of semantic elements</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Articles</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+
+    <section>
+        <h2>Section: Latest Articles</h2>
+
+        <article>
+            <h3>Article One</h3>
+            <p>
+                This article demonstrates the use of the 
+                <mark>&lt;article&gt;</mark> element.
+            </p>
+
+            <figure>
+                <img src="https://via.placeholder.com/300" alt="Placeholder image">
+                <figcaption>Figure with Figcaption</figcaption>
+            </figure>
+
+            <p>Published on <time datetime="2026-02-10">February 10, 2026</time></p>
+
+            <details>
+                <summary>Read more</summary>
+                <p>This content is hidden until the user expands it.</p>
+            </details>
+        </article>
+
+        <article>
+            <h3>Article Two</h3>
+            <p>
+                Articles are independent, reusable blocks of content.
+            </p>
+        </article>
+
+    </section>
+
+    <aside>
+        <h2>Aside</h2>
+        <p>This content is related but not part of the main flow.</p>
+
+        <address>
+            Written by <strong>John Doe</strong><br>
+            Email: john@example.com
+        </address>
+    </aside>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Semantic HTML Demo</p>
+    <p>Built using <mark>HTML5 semantic elements</mark></p>
+</footer>
+
+</body>
+</html>
